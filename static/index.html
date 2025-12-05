@@ -1,0 +1,36 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Emoji Vote</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel="stylesheet" href="/static/styles.css"/>
+</head>
+<body>
+  <main class="container">
+    <h1>Emoji Vote</h1>
+    <p>Click your favorite emoji and see the counter go up in real time.</p>
+
+    <section class="votes" aria-label="Vote buttons">
+      <button data-testid="btn-thumbs" aria-label="Vote thumbs up">👍</button>
+      <button data-testid="btn-heart"  aria-label="Vote heart eyes">😍</button>
+      <button data-testid="btn-lol"    aria-label="Vote laugh">😂</button>
+    </section>
+
+    <section class="counters" aria-label="Vote counters">
+      <div>👍 <span data-testid="count-thumbs">0</span></div>
+      <div>😍 <span data-testid="count-heart">0</span></div>
+      <div>😂 <span data-testid="count-lol">0</span></div>
+    </section>
+
+    <!-- Dev/test helper -->
+    <button data-testid="btn-reset" class="reset" aria-label="Reset counts">Reset</button>
+
+    <section class="status-wrap" aria-live="polite">
+      <div data-testid="status" class="status" data-visible="0"></div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>

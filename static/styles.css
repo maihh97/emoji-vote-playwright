@@ -1,0 +1,12 @@
+
+:root { font-family: system-ui, sans-serif; }
+.container { max-width: 680px; margin: 2rem auto; padding: 0 1rem; text-align: center; }
+h1 { margin-bottom: .5rem; }
+.votes { display: flex; gap: 1rem; justify-content: center; margin: 1rem 0; }
+.votes button { font-size: 2rem; padding: .5rem 1rem; cursor: pointer; }
+.votes button[disabled] { opacity: .5; cursor: not-allowed; }
+.counters { display: flex; gap: 2rem; justify-content: center; font-size: 1.25rem; margin-top: 1rem; }
+.status.status-wrap { min-height: 1.25rem; margin-top: .75rem; }
+.status { color: #b00020; visibility: hidden; }
+.status[data-visible="1"] { visibility: visible; }
+.reset { margin-top: 1rem; }
